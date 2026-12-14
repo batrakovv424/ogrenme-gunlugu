@@ -5,3 +5,4 @@ Bu günlükte yazılım ve bilgisayar bilimi dersleri sırasında öğrendiğim 
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 14.12.2026 | C++ Fonksiyonlar | [cpp/fonksiyonlar.md](cpp/fonksiyonlar.md) |
